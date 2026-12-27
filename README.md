@@ -9,8 +9,8 @@ This page only holds the builds. **It's a test build:** things are unfinished, a
 
 Take the newest one from [Releases](../../releases):
 
-- **Windows:** `HorseEaster-build10-windows.zip` (or the newest number)
-- **Mac:** `HorseEaster-build10-mac.zip`
+- **Windows:** `HorseEaster-build14.2-windows.zip` (or the newest number)
+- **Mac:** `HorseEaster-build14.2-mac.zip`
 
 ## Start it
 
